@@ -12,6 +12,16 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// Cinder Coast GP — what this entrypoint does for our race:
+// It gathers the finished cliffside racer from game/ together with its
+// screenshots/ stills and stages both in the submission folder, so the
+// judge receives one self-contained package instead of loose files.
+// It then asks the vendored make.fun helper to compose dossier.json,
+// the machine-readable summary describing the entry for scoring.
+// The destination comes from MAKEFUN_OUTPUT_DIR when set, falling back
+// to /output inside the grader, so the same command works locally and
+// in the official container without any code change.
+
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
