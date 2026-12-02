@@ -1,6 +1,20 @@
-# Cinder Coast GP
+# cinder-coast-gp
 
-A top-down 2D arcade racer on an original cliffside circuit — **Cinder Coast Circuit** — built for the make.fun *best-racing-game* bounty. Static files only: no build step, no network requests, no external libraries.
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/doilpok/cinder-coast-gp/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/doilpok/cinder-coast-gp/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+A top-down 2D arcade racer on an original cliffside circuit — Cinder Coast Circuit — built for the make.fun best-racing-game bounty. Static files only: no build step, no network requests, no external libraries.
+
+## Run it
+
+```sh
+node serve.ts   # serves game/ at http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=224bpj8a&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
 
 ## The game
 
@@ -21,12 +35,6 @@ The game supports deterministic staged frames for screenshots:
 ?shot=action&seed=1   lap 2, flat out through the S-bends
 ?shot=drift&seed=1    hairpin slide with tyre marks
 ?shot=finish&seed=1   results screen after the chequered flag
-```
-
-## Run it
-
-```sh
-node serve.ts   # serves game/ at http://localhost:8080
 ```
 
 ## Source layout
